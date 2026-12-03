@@ -6,7 +6,7 @@ The short answer: **not on the raw numbers, but yes once age is allowed for.** D
 
 Built for the Programming for AI & Data Science module (Year in AI and Data Science, University of Birmingham), then extended with a funnel plot and regression.
 
-
+![Prescribing rate by deprivation, allowing for age](fig7b_deprivation_age_adjusted.png)
 
 ## Questions
 
@@ -42,15 +42,15 @@ One month of the full EPD is about 17 million rows (around 6.5 GB). So I pulled 
 
 **2. But not all the way.** Even after allowing for age, prescribing peaks at an IMD score of about 44 and falls in the most deprived practices. Ethnicity is a likely part of the rest (Walters et al., 2008), but this data can't test it.
 
-![Prescribing rate vs deprivation, coloured by age](figures/fig7a_deprivation_coloured_by_age.png)
+![Prescribing rate vs deprivation, coloured by age](fig7a_deprivation_coloured_by_age.png)
 
 **3. The type of drug changes with deprivation.** SSRIs fall from 56% to 45% of items from least to most deprived quintile. Tricyclics (mainly amitriptyline) rise from 18% to 26%, and are higher per patient too. That fits more low-dose use for chronic pain and sleep.
 
-![Drug mix by deprivation quintile](figures/fig5_drug_mix_by_quintile.png)
+![Drug mix by deprivation quintile](fig5_drug_mix_by_quintile.png)
 
 **4. Only five practices are real outliers.** Practices vary far more than chance would explain (163 of 175 would be flagged by simple Poisson limits). With overdispersion-adjusted limits, four are high (Hawkesley, Eden Court, Croft and Bosworth) and one is low (Halcyon, which serves very young areas). The homeless health service has the highest rate but isn't an outlier once its small list is allowed for.
 
-![Funnel plot](figures/fig6_funnel_plot.png)
+![Funnel plot](fig6_funnel_plot.png)
 
 **5. Volume was flat over the year** once working days are accounted for (r = 0.76 with working days), but cost per item rose about 6%.
 
@@ -74,7 +74,7 @@ One month of the full EPD is about 17 million rows (around 6.5 GB). So I pulled 
 ├── get_epd_data.py        # downloads the EPD extract from the NHSBSA API
 ├── requirements.txt
 ├── LICENSE
-├── figures/               # every figure, saved by the notebook
+├── fig*.png               # every figure (the notebook saves them to figures/)
 └── data/                  # not in the repo — see below
 ```
 
