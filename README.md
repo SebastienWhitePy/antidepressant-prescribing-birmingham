@@ -6,7 +6,7 @@ The short answer: **not on the raw numbers, but yes once age is allowed for.** D
 
 Built for the Programming for AI & Data Science module (Year in AI and Data Science, University of Birmingham), then extended with a funnel plot and regression.
 
-![Prescribing rate by deprivation, allowing for age](figures/fig7b_deprivation_age_adjusted.png)
+
 
 ## Questions
 
