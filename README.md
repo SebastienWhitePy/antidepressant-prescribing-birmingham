@@ -70,7 +70,7 @@ One month of the full EPD is about 17 million rows (around 6.5 GB). So I pulled 
 ## Run it yourself
 
 ```
-├── project_notebook.ipynb
+├── Main_Project.ipynb
 ├── get_epd_data.py        # downloads the EPD extract from the NHSBSA API
 ├── requirements.txt
 ├── LICENSE
